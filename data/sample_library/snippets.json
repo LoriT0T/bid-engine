@@ -1,0 +1,69 @@
+{
+  "_disclaimer": "SAMPLE / SYNTHETIC content. Fabricated for illustration only. NOT real proprietary bid material. Every record has synthetic=true.",
+  "snippets": [
+    {
+      "id": "S-METH-01",
+      "section_type": "methodology",
+      "tags": ["methodology", "approach", "phased", "delivery", "plan", "scope", "work"],
+      "synthetic": true,
+      "text_en": "Our delivery approach is structured in four governed phases — Mobilize, Diagnose, Design, and Implement — each closing with a formal stage gate and client sign-off. We deploy a dedicated engagement lead and a quality reviewer independent of the delivery team, ensuring every deliverable is peer-reviewed before submission.",
+      "text_ar": "يقوم منهج التنفيذ لدينا على أربع مراحل محوكمة — التهيئة، والتشخيص، والتصميم، والتطبيق — تُختتم كل منها ببوابة مرحلية رسمية واعتماد من العميل. نُعيّن قائد ارتباط متفرغاً ومراجِع جودة مستقلاً عن فريق التنفيذ لضمان مراجعة كل مُخرَج من قِبل نظير قبل تسليمه."
+    },
+    {
+      "id": "S-TEAM-01",
+      "section_type": "team",
+      "tags": ["team", "staff", "personnel", "experts", "qualifications", "cv", "resources", "key"],
+      "synthetic": true,
+      "text_en": "The proposed team pairs senior advisors averaging fifteen years in public-sector transformation with bilingual analysts fluent in Arabic and English. All key personnel are named, with CVs and availability commitments attached, and a succession plan guarantees continuity should any member become unavailable.",
+      "text_ar": "يجمع الفريق المقترح بين مستشارين أوّلين بمتوسط خبرة خمسة عشر عاماً في تحول القطاع الحكومي ومحللين ثنائيي اللغة يتقنون العربية والإنجليزية. وقد تم تسمية جميع الكوادر الرئيسية مع إرفاق سِيَرهم الذاتية والتزامات توافرهم، إضافةً إلى خطة إحلال تضمن استمرارية العمل في حال تعذّر توافر أي عضو."
+    },
+    {
+      "id": "S-EXP-01",
+      "section_type": "experience",
+      "tags": ["experience", "track", "record", "past", "performance", "references", "projects", "similar"],
+      "synthetic": true,
+      "text_en": "Over the past five years our firm has delivered comparable advisory engagements for regional government entities, spanning strategy formulation, operating-model design, and digital enablement. Reference engagements and client endorsements are available on request, and demonstrate consistent on-time, on-budget delivery.",
+      "text_ar": "خلال السنوات الخمس الماضية نفّذت شركتنا ارتباطات استشارية مماثلة لجهات حكومية إقليمية، شملت صياغة الاستراتيجيات وتصميم نماذج التشغيل والتمكين الرقمي. وتتوفر عند الطلب نماذج من المشاريع المرجعية وشهادات العملاء التي تُبرهن على التزامنا المتسق بالتسليم في الموعد وضمن الميزانية."
+    },
+    {
+      "id": "S-QA-01",
+      "section_type": "quality",
+      "tags": ["quality", "assurance", "qa", "standards", "review", "governance", "control", "iso"],
+      "synthetic": true,
+      "text_en": "Quality is governed by a documented assurance framework: every deliverable passes a three-tier review — author, independent peer, and engagement partner — against an agreed acceptance checklist. Issues are logged and tracked to closure, and a quarterly quality audit reports directly to the client steering committee.",
+      "text_ar": "تُحوكم الجودة عبر إطار ضمان موثّق: يمرّ كل مُخرَج بمراجعة ثلاثية المستويات — المُعِدّ، ونظير مستقل، وشريك الارتباط — وفق قائمة قبول متفق عليها. وتُسجَّل الملاحظات وتُتابَع حتى إغلاقها، فيما يرفع تدقيق جودة ربع سنوي تقاريره مباشرةً إلى لجنة التوجيه لدى العميل."
+    },
+    {
+      "id": "S-TIME-01",
+      "section_type": "timeline",
+      "tags": ["timeline", "schedule", "milestones", "duration", "delivery", "plan", "gantt", "phases"],
+      "synthetic": true,
+      "text_en": "The engagement is delivered over a defined timeline with clearly marked milestones and dependencies. A baseline schedule is established at mobilization, tracked weekly against actuals, and any variance is escalated early with a recovery plan so committed milestone dates are protected.",
+      "text_ar": "يُنفَّذ الارتباط وفق جدول زمني محدد بمعالم واضحة وتبعيات مبيّنة. ويُعتمد جدول أساسي عند مرحلة التهيئة، ويُتابَع أسبوعياً مقارنةً بالإنجاز الفعلي، مع التصعيد المبكر لأي انحراف وتقديم خطة استدراك بما يحفظ التزامنا بمواعيد المعالم المتفق عليها."
+    },
+    {
+      "id": "S-PRICE-01",
+      "section_type": "commercial",
+      "tags": ["price", "pricing", "commercial", "cost", "fee", "financial", "proposal", "value"],
+      "synthetic": true,
+      "text_en": "Our commercial proposal is transparent and fixed-fee by deliverable, with no hidden costs. The fee structure aligns payment to accepted milestones, giving the client budget certainty and protecting value, with a clear change-control mechanism for any agreed scope variation.",
+      "text_ar": "عرضنا المالي شفّاف وقائم على رسوم ثابتة لكل مُخرَج دون أي تكاليف خفية. ويربط هيكل الرسوم الدفعات بالمعالم المعتمدة بما يمنح العميل يقيناً في الموازنة ويحفظ القيمة، مع آلية واضحة لضبط التغيير لأي تعديل متفق عليه في النطاق."
+    },
+    {
+      "id": "S-COMP-01",
+      "section_type": "compliance",
+      "tags": ["compliance", "requirements", "regulatory", "conform", "policy", "data", "confidentiality", "security"],
+      "synthetic": true,
+      "text_en": "We confirm full compliance with the stated requirements and applicable local regulations. Client data is handled under strict confidentiality, stored within agreed jurisdictional boundaries, and access is restricted on a need-to-know basis with audit logging throughout the engagement.",
+      "text_ar": "نؤكد الامتثال الكامل للمتطلبات المنصوص عليها والأنظمة المحلية ذات الصلة. وتُعالَج بيانات العميل بسرّية تامة وتُخزَّن ضمن الحدود الاختصاصية المتفق عليها، مع تقييد الوصول إليها وفق مبدأ الحاجة إلى المعرفة وتسجيل التدقيق طوال مدة الارتباط."
+    },
+    {
+      "id": "S-GEN-01",
+      "section_type": "general",
+      "tags": ["general", "overview", "introduction", "understanding", "objectives", "summary"],
+      "synthetic": true,
+      "text_en": "We have read and understood the objectives set out in this tender and are confident in our ability to meet them. The following response addresses each requirement in turn, demonstrating our understanding of the client's context and the outcomes the engagement must achieve.",
+      "text_ar": "لقد اطّلعنا على الأهداف الواردة في هذه المناقصة واستوعبناها، وكلّنا ثقة بقدرتنا على تحقيقها. ويتناول العرض التالي كل متطلب على حدة بما يُظهر فهمنا لسياق العميل وللنتائج التي يجب أن يحققها الارتباط."
+    }
+  ]
+}

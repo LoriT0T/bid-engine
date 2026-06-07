@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>bid-engine — Bilingual Bid Drafter</title>
+  <link rel="stylesheet" href="{{ url_for('static', filename='styles.css') }}" />
+</head>
+<body>
+  <header class="topbar">
+    <div class="wrap">
+      <h1>Bilingual Bid Drafter</h1>
+      <p class="subtitle">AI-generated <strong>DRAFT</strong> for professional review — Arabic &amp; English, side by side.</p>
+      <div id="modeBanner" class="mode-banner" hidden></div>
+    </div>
+  </header>
+
+  <main class="wrap">
+    <section class="panel input-panel">
+      <h2>1 · Provide the tender</h2>
+      <p class="muted">Paste the tender text, or upload a <code>.txt</code>, <code>.docx</code>, or <code>.pdf</code>.
+        Uploaded files are processed in memory for this request only and are not stored.</p>
+
+      <textarea id="tenderText" rows="10" placeholder="Paste tender text here…"></textarea>
+
+      <div class="row">
+        <label class="filelabel">
+          <input type="file" id="tenderFile" accept=".txt,.docx,.pdf" />
+          <span id="fileName">Choose file…</span>
+        </label>
+        <button id="loadSample" class="secondary" type="button">Load sample tender</button>
+      </div>
+
+      <div class="row">
+        <button id="quickDemo" class="primary" type="button">⚡ Quick demo · 3 sections (~30s)</button>
+        <button id="generateAll" class="secondary" type="button">Generate all sections (slower)</button>
+      </div>
+      <p class="muted small">Quick demo drafts a representative subset (an English-source, an
+        Arabic-source, and a commercial/compliance requirement) so you see real bilingual output
+        fast. “Generate all” drafts every requirement and can take a minute or two.</p>
+    </section>
+
+    <section id="overallProgress" class="overall-progress" hidden>
+      <div class="op-head">
+        <span id="opStatus">Generating…</span>
+        <span id="opCount">0 / 0 sections</span>
+      </div>
+      <div class="op-bar"><div id="opFill" class="op-fill"></div></div>
+    </section>
+
+    <section id="reviewNotice" class="review-notice" hidden>
+      ⚠ <strong>DRAFT — review before use.</strong> Every section must be verified by a bid
+      professional before submission. The model can introduce specifics the tender did not state
+      (e.g. an assumed jurisdiction or figure). The drafts below are <strong>editable</strong> —
+      this human-refinement step is part of the process, not an afterthought.
+    </section>
+
+    <section id="results" class="results" hidden></section>
+  </main>
+
+  <footer class="footer wrap">
+    <p>Grounded in a <strong>SAMPLE / SYNTHETIC</strong> content library — not real proprietary bid
+      content. This tool <strong>drafts; a human finalizes</strong>. It is not a deployed, certified,
+      or submission-ready product. The OpenRouter key lives only in the server environment and is
+      never sent to your browser.</p>
+  </footer>
+
+  <script src="{{ url_for('static', filename='app.js') }}"></script>
+</body>
+</html>

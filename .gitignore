@@ -1,0 +1,21 @@
+# --- Secrets: never commit these ---
+.env
+.env.*
+!.env.example
+*.key
+secrets/
+
+# --- Generated output ---
+out/
+*.log
+
+# --- Python ---
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.mypy_cache/
+.pytest_cache/
+
+# --- OS ---
+.DS_Store

@@ -1,0 +1,4 @@
+# Web app dependencies. The ENGINE itself is stdlib-only and needs none of these.
+Flask>=3.0,<4.0
+pypdf>=4.0
+# .docx is parsed with the Python standard library (zipfile + xml) — no dependency.
